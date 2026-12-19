@@ -644,6 +644,26 @@
     .post-grid:not(:empty) + .blog-empty,
     .review-grid:not(:empty) + .blog-empty { display: none; }
 
+
+    /* ---------- Reviews ---------- */
+    .review-grid { display: grid; gap: 28px; grid-template-columns: 1fr; }
+    @media (min-width: 720px) { .review-grid { grid-template-columns: repeat(2, 1fr); } }
+    .review {
+      margin: 0;
+      padding: 28px 24px 22px;
+      background: var(--surface);
+      border: 2px solid var(--pop);
+      border-radius: var(--radius);
+      box-shadow: 6px 6px 0 var(--pink);
+    }
+    .review:nth-child(3n+2) { box-shadow: 6px 6px 0 var(--orange); }
+    .review:nth-child(3n) { box-shadow: 6px 6px 0 var(--coral); }
+    .review blockquote { margin: 0 0 14px; font-size: 1.05rem; line-height: 1.65; }
+    .review figcaption { font-family: var(--font-hand); font-size: 1.6rem; color: var(--heading); line-height: 1.2; }
+    .review figcaption span { display: block; font-family: var(--font-body); font-size: 0.9rem; color: var(--text-muted); }
+    .review-cta { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .review-cta p { margin: 0; color: var(--text-muted); }
+
     /* Category pills stay inert until there are posts to filter */
     .pill:disabled { cursor: default; }
     .pill:disabled:hover { transform: none; }
@@ -1218,9 +1238,18 @@
             <h2 class="section-title" id="reviews-title">What people <em>say</em></h2>
           </div>
         </div>
-        <!-- To add a review, put a <figure class="review"> inside .review-grid and delete the .blog-empty note. -->
+        <!-- To add an approved review, put a <figure class="review"> inside .review-grid (copy the example below) and delete the .blog-empty note.
+        <figure class="review">
+          <blockquote><p>Review text goes here.</p></blockquote>
+          <figcaption>Their name<span>Their role or company</span></figcaption>
+        </figure>
+        -->
         <div class="review-grid"></div>
         <p class="blog-empty hand">Reviews coming soon.</p>
+        <div class="review-cta">
+          <a class="btn btn-primary" href="/review/">Write a review</a>
+          <p>Worked with me or learned something here? I would love to hear about it.</p>
+        </div>
       </div>
     </section>
 

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Write a review | Girl AI'm Just Curious</title>
+  <meta name="description" content="Share your experience of working with Victry or reading Girl AI'm Just Curious.">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink: #E5007D; --orange: #F5921B; --coral: #FF6B4A; --navy: #0B1F4A; --cream: #FAF6F1;
+      --white: #FFFFFF; --text-muted: #46546F; --border: #E8DFD4;
+      --font-heading: "Playfair Display", Georgia, serif;
+      --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      --font-hand: "Caveat", "Segoe Print", cursive;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--cream); color: var(--navy); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; }
+    .wrap { max-width: 640px; margin: 0 auto; padding: 32px 16px 64px; }
+    .back { display: inline-block; margin-bottom: 24px; color: var(--navy); font-weight: 700; }
+    .eyebrow { display: block; font-family: var(--font-hand); font-size: 1.8rem; color: var(--pink); line-height: 1; }
+    h1 { font-family: var(--font-heading); font-weight: 800; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.1; margin: 4px 0 12px; }
+    h1 em { color: var(--pink); }
+    .intro { color: var(--text-muted); margin: 0 0 28px; }
+    form { background: var(--white); border: 2px solid var(--navy); border-radius: 18px; box-shadow: 6px 6px 0 var(--pink); padding: 24px 20px; display: grid; gap: 18px; }
+    label { display: block; font-weight: 700; margin-bottom: 6px; }
+    .hint { font-weight: 400; color: var(--text-muted); font-size: 0.9rem; }
+    input[type="text"], textarea {
+      width: 100%; font: inherit; color: var(--navy); background: var(--cream);
+      border: 2px solid var(--navy); border-radius: 12px; padding: 12px 14px;
+    }
+    textarea { min-height: 170px; resize: vertical; }
+    input:focus-visible, textarea:focus-visible, button:focus-visible, .back:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+    .consent { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; }
+    .consent input { width: 22px; height: 22px; flex: none; margin-top: 2px; accent-color: var(--pink); }
+    .btn {
+      justify-self: start; display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px; border: 2px solid var(--navy); border-radius: 999px; background: var(--pink); color: var(--white);
+      box-shadow: 4px 4px 0 var(--navy); font: inherit; font-weight: 700; cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease;
+    }
+    .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--navy); background: var(--coral); }
+    .btn:disabled { opacity: 0.6; cursor: default; transform: none; }
+    .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .msg { margin: 0; font-weight: 700; }
+    .msg.error { color: #B3261E; }
+    .thanks { text-align: center; padding: 40px 20px; background: var(--white); border: 2px solid var(--navy); border-radius: 18px; box-shadow: 6px 6px 0 var(--orange); }
+    .thanks h2 { font-family: var(--font-heading); font-size: 2rem; margin: 0 0 8px; }
+    .thanks p { margin: 0; color: var(--text-muted); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="/#reviews">&larr; Back to the site</a>
+    <span class="eyebrow">kind words</span>
+    <h1>Write a <em>review</em></h1>
+    <p class="intro">Thank you for taking a moment to share your experience. Your words go straight to Victry, who reads each one personally and then chooses which to feature on the website, so nothing appears without being checked first.</p>
+
+    <form id="review-form" novalidate>
+      <div class="trap" aria-hidden="true">
+        <label for="botcheck">Leave this empty</label>
+        <input type="text" id="botcheck" name="botcheck" tabindex="-1" autocomplete="off">
+      </div>
+      <div>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="role">Your role or company <span class="hint">(optional)</span></label>
+        <input type="text" id="role" name="role" autocomplete="organization-title">
+      </div>
+      <div>
+        <label for="review">Your review</label>
+        <textarea id="review" name="review" required></textarea>
+      </div>
+      <label class="consent" for="consent">
+        <input type="checkbox" id="consent" name="consent" required>
+        <span>I am happy for my name and review to be shown on the Girl AI'm Just Curious website.</span>
+      </label>
+      <p class="msg error" id="error" role="alert" hidden></p>
+      <button class="btn" type="submit" id="submit">Send my review</button>
+    </form>
+
+    <div class="thanks" id="thanks" role="status" hidden>
+      <h2>Thank you</h2>
+      <p>Your review is on its way to Victry. It really does mean a lot.</p>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      // Free Web3Forms access key (it is designed to sit in public page code).
+      // Reviews are emailed to Victry, who approves them before they go on the site.
+      var ACCESS_KEY = 'REPLACE_WITH_WEB3FORMS_ACCESS_KEY';
+
+      var form = document.getElementById('review-form');
+      var errorEl = document.getElementById('error');
+      var btn = document.getElementById('submit');
+
+      function showError(text) { errorEl.textContent = text; errorEl.hidden = false; }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        errorEl.hidden = true;
+        var name = form.name.value.trim();
+        var review = form.review.value.trim();
+        if (!name || !review) { showError('Please add your name and your review before sending.'); return; }
+        if (!form.consent.checked) { showError('Please tick the box so I know I can share your review on the site.'); return; }
+        if (ACCESS_KEY.indexOf('REPLACE') === 0) { showError('The review form is not switched on yet. Please check back soon.'); return; }
+
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            access_key: ACCESS_KEY,
+            subject: 'New website review from ' + name,
+            from_name: 'Girl AI\'m Just Curious reviews',
+            name: name,
+            role: form.role.value.trim(),
+            review: review,
+            permission_to_publish: 'Yes',
+            botcheck: form.botcheck.value
+          })
+        }).then(function (r) { return r.json(); }).then(function (data) {
+          if (!data.success) throw new Error(data.message || 'failed');
+          form.hidden = true;
+          document.getElementById('thanks').hidden = false;
+          window.scrollTo(0, 0);
+        }).catch(function () {
+          btn.disabled = false;
+          btn.textContent = 'Send my review';
+          showError('Sorry, something went wrong sending your review. Please try again in a moment.');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
