@@ -636,7 +636,8 @@
       border-radius: var(--radius);
     }
 
-    .post-grid:not(:empty) + .blog-empty { display: none; }
+    .post-grid:not(:empty) + .blog-empty,
+    .review-grid:not(:empty) + .blog-empty { display: none; }
 
     /* Category pills stay inert until there are posts to filter */
     .pill:disabled { cursor: default; }
@@ -1097,15 +1098,23 @@
           <span class="sticker">Property. AI. Art. Curiosity.</span>
           <h1>Hey, I'm <span class="name squiggle-under">Victry<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 Q25 2 50 9 T100 9 T150 9 T198 7" fill="none" stroke="#F5921B" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
           <p class="lead">
-            A certified busybody working in property development, with a growing obsession with AI and an
-            artist's heart. This is where I document it all: the projects, the lessons, the AI tools changing
-            how I work, and the hunt for my first investment property.
+            If you're here, I hope you're ready to be part of the curious community. I've built my career in
+            real estate, with a degree in architecture. In late 2025 I began exploring AI, large language
+            models and generative AI, and I now help working professionals, founders and businesses in the
+            built environment, from complete beginners to teams looking at what else AI can do for their
+            processes.
+          </p>
+          <p class="lead">
+            I also write about life after graduation, investing in property and building businesses. This
+            blog is where I document the journey, and stop being afraid of sharing it with the people around
+            me who are just like me. And I'm not only curious about AI for myself: I'm curious about how it
+            can change the property sector as a whole.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#blog">Read the blog
               <svg width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg>
             </a>
-            <a class="btn btn-light" href="#about">About me</a>
+            <a class="btn btn-light" href="#about">The journey</a>
           </div>
         </div>
       </div>
@@ -1130,6 +1139,68 @@
         </div>
       </div>
     </div>
+
+    <!-- ===================== LET'S CONNECT ===================== -->
+    <section class="section" id="contact" aria-labelledby="connect-title" style="padding-top:48px">
+      <div class="container">
+        <div class="connect">
+          <svg class="sparkle c1" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+          <svg class="sparkle c2" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+          <svg class="sparkle c3" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+          <svg class="sparkle c4" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
+
+          <span class="eyebrow">come say hi</span>
+          <h2 id="connect-title">Let's Connect</h2>
+          <p>If you'd like a free 30-minute conversation about how I could help you or your team with your AI infrastructure and knowledge, book below.</p>
+          <!-- Calendly booking link -->
+          <a class="book-btn" href="https://calendly.com/hello-laizaproperties/30min" target="_blank" rel="noopener">
+            <svg width="22" height="22" aria-hidden="true"><use href="#icon-calendar"/></svg>
+            Book a call
+          </a>
+          <p class="or-connect hand">or just want to connect?</p>
+          <ul class="social-list">
+            <li>
+              <a class="social-link" href="https://www.instagram.com/propertywithvic/" target="_blank" rel="noopener">
+                <span class="ico" aria-hidden="true"><svg width="22" height="22"><use href="#icon-instagram"/></svg></span>
+                <span>Instagram <small>@propertywithvic</small></span>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://www.linkedin.com/in/victry-simbo/" target="_blank" rel="noopener">
+                <span class="ico" aria-hidden="true"><svg width="22" height="22"><use href="#icon-linkedin"/></svg></span>
+                <span>LinkedIn <small>Let's connect</small></span>
+              </a>
+            </li>
+          </ul>
+
+          <!-- Subscribe: hidden until the Beacons link is added.
+               To switch on: replace the href with your Beacons subscribe page and delete the word "hidden". -->
+          <div class="subscribe" hidden>
+            <p class="or-connect hand">want updates in your inbox?</p>
+            <a class="subscribe-btn" href="https://beacons.ai/your-page" target="_blank" rel="noopener">
+              <svg width="22" height="22" aria-hidden="true"><use href="#icon-mail"/></svg>
+              Subscribe
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title" style="padding-top:8px">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">kind words</span>
+            <h2 class="section-title" id="reviews-title">What people <em>say</em></h2>
+          </div>
+        </div>
+        <!-- To add a review, put a <figure class="review"> inside .review-grid and delete the .blog-empty note. -->
+        <div class="review-grid"></div>
+        <p class="blog-empty hand">Reviews coming soon.</p>
+      </div>
+    </section>
 
     <!-- ===================== CATEGORY PILLS ===================== -->
     <section class="categories" aria-labelledby="categories-title">
@@ -1214,81 +1285,12 @@
       </div>
     </section>
 
-    <!-- ===================== LET'S CONNECT ===================== -->
-    <section class="section" id="contact" aria-labelledby="connect-title" style="padding-top:8px">
-      <div class="container">
-        <div class="connect">
-          <svg class="sparkle c1" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
-          <svg class="sparkle c2" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
-          <svg class="sparkle c3" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
-          <svg class="sparkle c4" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-sparkle"/></svg>
-
-          <span class="eyebrow">come say hi</span>
-          <h2 id="connect-title">Let's Connect</h2>
-          <p>Got a question, a property chat, an art commission or just curious too?</p>
-          <!-- Calendly booking link -->
-          <a class="book-btn" href="https://calendly.com/hello-laizaproperties/30min" target="_blank" rel="noopener">
-            <svg width="22" height="22" aria-hidden="true"><use href="#icon-calendar"/></svg>
-            Book a call
-          </a>
-          <p class="or-connect hand">or just want to connect?</p>
-          <ul class="social-list">
-            <li>
-              <a class="social-link" href="https://www.instagram.com/propertywithvic/" target="_blank" rel="noopener">
-                <span class="ico" aria-hidden="true"><svg width="22" height="22"><use href="#icon-instagram"/></svg></span>
-                <span>Instagram <small>@propertywithvic</small></span>
-              </a>
-            </li>
-            <li>
-              <a class="social-link" href="https://www.linkedin.com/in/victry-simbo/" target="_blank" rel="noopener">
-                <span class="ico" aria-hidden="true"><svg width="22" height="22"><use href="#icon-linkedin"/></svg></span>
-                <span>LinkedIn <small>Let's connect</small></span>
-              </a>
-            </li>
-          </ul>
-
-          <!-- Subscribe: hidden until the Beacons link is added.
-               To switch on: replace the href with your Beacons subscribe page and delete the word "hidden". -->
-          <div class="subscribe" hidden>
-            <p class="or-connect hand">want updates in your inbox?</p>
-            <a class="subscribe-btn" href="https://beacons.ai/your-page" target="_blank" rel="noopener">
-              <svg width="22" height="22" aria-hidden="true"><use href="#icon-mail"/></svg>
-              Subscribe
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
     <div class="container" aria-hidden="true"><div class="wave-divider"></div></div>
 
     <!-- ===================== ABOUT ===================== -->
-    <section class="section" id="about" aria-labelledby="about-title">
+    <section class="section" id="about" aria-labelledby="journey-title">
       <div class="container">
-        <div class="about-top">
-          <div>
-            <span class="eyebrow">about me</span>
-            <h2 class="section-title" id="about-title">The woman behind <em>it all</em></h2>
-          </div>
-          <div class="about-blurb">
-            <span class="hi hand" aria-hidden="true">heya</span>
-            <p>
-              I started this blog as a place to document my journey, and to stop being
-              afraid of sharing it with the people around me who are just like me.
-            </p>
-            <p>
-              It's also where I share how my curiosity about AI has grown over time, and the positive influence
-              I believe it's having on property.
-            </p>
-            <p>
-              And I'm not only curious about AI for myself. I'm curious about how it can change the property
-              sector as a whole.
-            </p>
-          </div>
-        </div>
-
-        <h3 class="journey-title">The <span class="squiggle-under">Journey<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 Q25 2 50 9 T100 9 T150 9 T198 7" fill="none" stroke="#E5007D" stroke-width="5" stroke-linecap="round"/></svg></span></h3>
+        <h3 class="journey-title" id="journey-title">The <span class="squiggle-under">Journey<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 Q25 2 50 9 T100 9 T150 9 T198 7" fill="none" stroke="#E5007D" stroke-width="5" stroke-linecap="round"/></svg></span></h3>
 
         <ol class="timeline">
           <li class="stop">
