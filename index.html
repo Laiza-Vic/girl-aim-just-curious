@@ -296,7 +296,7 @@
 
     .guide-card {
       position: relative;
-      padding: 40px 24px 32px;
+      padding: 28px 22px 24px;
       background: var(--orange);
       color: var(--navy);
       border: 2px solid var(--pop);
@@ -326,7 +326,7 @@
     }
 
     @media (min-width: 768px) {
-      .guide-card { padding: 48px 56px 44px; }
+      .guide-card { padding: 34px 44px 32px; }
     }
 
     /* ---------- Blog grid ---------- */
@@ -896,6 +896,14 @@
     .kind .review { color: var(--navy); }
     .kind .review:nth-child(n) { box-shadow: 6px 6px 0 var(--navy); }
     .kind .review blockquote { color: var(--navy); }
+    /* Slimmer, tighter review boxes */
+    .kind .review-grid { gap: 20px; max-width: 880px; }
+    .kind .review { padding: 16px 18px 14px; box-shadow: 4px 4px 0 var(--navy); }
+    .kind .review:nth-child(n) { box-shadow: 4px 4px 0 var(--navy); }
+    .kind .review blockquote { font-size: 0.95rem; line-height: 1.55; margin-bottom: 10px; }
+    .kind .review blockquote p { margin: 0 0 0.6em; }
+    .kind .review figcaption { font-size: 1.4rem; }
+    .kind .review figcaption span { font-size: 0.85rem; }
 
     /* ---------- Redesign: let's work together band ---------- */
     .connect {
