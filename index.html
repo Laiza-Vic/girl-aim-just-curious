@@ -914,6 +914,7 @@
     .connect .c2 { color: var(--white); }
     .connect .c3 { color: var(--pink); }
     .connect .c4 { color: var(--white); }
+    .connect h2 .squiggle-under svg { bottom: -0.3em; height: 0.26em; }
     .connect h2 { color: var(--navy); font-size: clamp(2.1rem, 7vw, 3.2rem); font-weight: 800; margin-bottom: 0.3em; }
     .connect p { color: var(--navy); font-size: 1.1rem; }
     .connect p.or-connect { color: var(--navy); }
@@ -930,12 +931,11 @@
       .connect-left { position: relative; }
       .connect h2 { font-size: clamp(3rem, 5.4vw, 4.4rem); line-height: 1.02; margin-bottom: 0.2em; }
       .connect-squiggle { width: 150px; margin-top: 8px; }
-      .connect-burst { position: absolute; width: 96px; right: 4%; top: -34px; transform: rotate(12deg); }
       .connect-right p { margin-left: 0; margin-right: 0; max-width: 30em; }
       .connect .social-list { justify-content: flex-start; }
       .connect p.or-connect { margin-left: 0; }
     }
-    @media (max-width: 879px) { .connect-burst, .connect-squiggle { display: none; } }
+    @media (max-width: 879px) { .connect-squiggle { display: none; } }
 
     /* ---------- Motion preferences ---------- */
     @media (prefers-reduced-motion: reduce) {
@@ -1217,10 +1217,6 @@
       <div class="container connect-inner">
         <div class="connect-left">
           <h2 id="connect-title">Let's work <span class="squiggle-under">together<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 Q25 2 50 9 T100 9 T150 9 T198 7" fill="none" stroke="#E5007D" stroke-width="5" stroke-linecap="round"/></svg></span></h2>
-          <svg class="connect-burst" viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke-linecap="round">
-            <path d="M60 6 L68 40 L100 22 L80 52 L114 60 L80 68 L100 98 L68 80 L60 114 L52 80 L20 98 L40 68 L6 60 L40 52 L20 22 L52 40 Z" fill="#E5007D" stroke="#0B1F4A" stroke-width="3" stroke-linejoin="round"/>
-            <circle cx="60" cy="60" r="12" fill="#FAF6F1" stroke="#0B1F4A" stroke-width="3"/>
-          </svg>
           <svg class="connect-squiggle" viewBox="0 0 160 30" aria-hidden="true" fill="none" stroke="#0B1F4A" stroke-width="4" stroke-linecap="round"><path d="M4 18 Q20 2 36 16 T68 16 T100 16 T132 16 T156 12"/></svg>
         </div>
         <div class="connect-right">
