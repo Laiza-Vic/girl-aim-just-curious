@@ -897,7 +897,21 @@
     .kind .review:nth-child(n) { box-shadow: 6px 6px 0 var(--navy); }
     .kind .review blockquote { color: var(--navy); }
     /* Slimmer, tighter review boxes */
-    .kind .review-grid { gap: 20px; max-width: 880px; }
+    /* One sideways-scrolling row; each card is only as tall as its own review */
+    .kind .review-grid {
+      display: flex; flex-wrap: nowrap; align-items: flex-start; gap: 20px;
+      overflow-x: auto; overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory; scroll-padding-left: 4px;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 4px 22px; margin: 0 -4px;
+      scrollbar-width: thin; scrollbar-color: var(--navy) rgba(255,255,255,0.35);
+    }
+    .kind .review-grid::-webkit-scrollbar { height: 8px; }
+    .kind .review-grid::-webkit-scrollbar-track { background: rgba(255,255,255,0.35); border-radius: 8px; }
+    .kind .review-grid::-webkit-scrollbar-thumb { background: var(--navy); border-radius: 8px; }
+    .kind .review { flex: 0 0 min(340px, 80vw); scroll-snap-align: start; }
+    .review-hint { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-family: var(--font-hand); font-size: 1.5rem; color: var(--cream); }
+    .review-hint svg { width: 44px; height: 16px; flex: none; }
     .kind .review { padding: 16px 18px 14px; box-shadow: 4px 4px 0 var(--navy); }
     .kind .review:nth-child(n) { box-shadow: 4px 4px 0 var(--navy); }
     .kind .review blockquote { font-size: 0.95rem; line-height: 1.55; margin-bottom: 10px; }
@@ -1207,7 +1221,8 @@
           <figcaption>Their name<span>Their role or company</span></figcaption>
         </figure>
         -->
-        <div class="review-grid">
+        <p class="review-hint hand" aria-hidden="true">scroll along for more <svg viewBox="0 0 44 16" fill="none" stroke="#FAF6F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8 H40 M33 2 L40 8 L33 14"/></svg></p>
+        <div class="review-grid" tabindex="0" role="region" aria-label="Reviews, scroll sideways for more">
           <figure class="review">
             <blockquote>
               <p>Design, Artifacts, Projects and Skills - having someone step through how to best use each of these has made such a difference!</p>
