@@ -942,6 +942,10 @@
     .connect p.or-connect { color: var(--navy); }
     .connect .book-btn { box-shadow: 4px 4px 0 var(--cream); border-color: var(--navy); }
     .connect .book-btn:hover { box-shadow: 6px 6px 0 var(--cream); }
+    .connect-actions { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-bottom: 4px; }
+    .connect .portfolio-btn { background: var(--cream); color: var(--navy); border-color: var(--navy); box-shadow: 4px 4px 0 var(--pink); }
+    .connect .portfolio-btn:hover { box-shadow: 6px 6px 0 var(--pink); }
+    @media (min-width: 880px) { .connect-actions { justify-content: flex-start; } }
     .connect .social-link { box-shadow: 4px 4px 0 var(--navy); }
     @media (min-width: 768px) { .connect { padding: 0; max-width: none; margin: 0; } }
 
@@ -1032,6 +1036,11 @@
         <path d="M4 36l5 6 6-5"/>
       </symbol>
 
+      <symbol id="icon-portfolio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="7" width="18" height="13" rx="3"/>
+        <path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/>
+        <path d="M3 13h18"/>
+      </symbol>
       <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <rect x="3" y="5" width="18" height="16" rx="3"/>
         <path d="M3 10h18"/>
@@ -1280,11 +1289,17 @@
         </div>
         <div class="connect-right">
         <p>If you'd like a free 30-minute conversation about how I could help you or your team with your AI infrastructure and knowledge, book below.</p>
-        <!-- Calendly booking link -->
-        <a class="book-btn" href="https://calendly.com/hello-laizaproperties/30min" target="_blank" rel="noopener">
-          <svg width="22" height="22" aria-hidden="true"><use href="#icon-calendar"/></svg>
-          Book a call
-        </a>
+        <div class="connect-actions">
+          <!-- Calendly booking link -->
+          <a class="book-btn" href="https://calendly.com/hello-laizaproperties/30min" target="_blank" rel="noopener">
+            <svg width="22" height="22" aria-hidden="true"><use href="#icon-calendar"/></svg>
+            Book a call
+          </a>
+          <a class="book-btn portfolio-btn" href="https://canva.link/victry-simbo-ai-portfolio" target="_blank" rel="noopener">
+            <svg width="22" height="22" aria-hidden="true"><use href="#icon-portfolio"/></svg>
+            Portfolio
+          </a>
+        </div>
         <p class="or-connect hand">or just want to connect?</p>
         <ul class="social-list">
           <li>
